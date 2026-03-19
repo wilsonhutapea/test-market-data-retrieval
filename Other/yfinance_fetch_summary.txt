@@ -1,0 +1,5 @@
+--- Summary ---
+Number of tickers downloaded: 81
+Number of rows in the final dataset: 333751
+Date range of the dataset: 1990-04-05 to 2026-03-12
+Data exported to: idx80_OHLCV_quant_dataset.csv
